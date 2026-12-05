@@ -3,3 +3,5 @@ A Ludo Game Website with backend node.js. A user can make a room code and share 
 Tech Stack: HTML, CSS and JS
 
 Click this link https://ludoarena-dus7.onrender.com to play. you can copy paste the link in to tabs to play as multiple player. Needs atleast 2 players to start the game.
+
+Built as a project for Hack Club's Crescent YSWS [You Ship We Ship] Program under the category Multiplayer.
